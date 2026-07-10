@@ -1,0 +1,13 @@
+trip_path: data/processed/trip_corridor_level.parquet
+metrics_dir: artifacts/metrics
+model_dir: artifacts/models
+embedding_dim: 16
+random_state: 42
+ftl_fixed_cost: 2500.0
+ftl_cost_per_km: 32.0
+carting_fixed_cost: 450.0
+carting_cost_per_km: 42.0
+carting_handling_cost: 250.0
+value_of_time_per_minute: 15.0
+late_penalty_per_minute: 35.0
+sla_multiplier: 1.20

@@ -1,0 +1,6 @@
+trip_path: data/processed/trip_corridor_level.parquet
+graph_path: artifacts/graphs/delhivery_corridor_graph.pkl
+metrics_dir: artifacts/metrics
+model_dir: artifacts/models
+embedding_dim: 16
+random_state: 42

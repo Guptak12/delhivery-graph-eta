@@ -1,0 +1,19 @@
+# Source dataset - competition data, not redistributable.
+# Place delivery_data.csv at data/raw/ before running Phase 1 (see README).
+data/
+
+# Generated outputs - regenerate with scripts/run_phase1..4.py
+artifacts/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

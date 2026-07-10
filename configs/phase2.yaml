@@ -1,0 +1,6 @@
+trip_path: data/processed/trip_corridor_level.parquet
+strata_path: data/processed/corridor_strata_weights.parquet
+graph_path: artifacts/graphs/delhivery_corridor_graph.pkl
+metrics_dir: artifacts/metrics
+figures_dir: reports/figures
+delay_threshold: 1.20

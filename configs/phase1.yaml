@@ -1,0 +1,5 @@
+input_path: data/raw/delivery_data.csv
+interim_dir: data/interim
+processed_dir: data/processed
+graph_dir: artifacts/graphs
+min_trips_per_edge: 3
